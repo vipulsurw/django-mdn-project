@@ -1,0 +1,8 @@
+Why two urls.py in locallibrary and catalog?
+
+
+catalog urls:
+Defines the actual specific pages within that app: 
+things like catalog/ (home), catalog/books/, catalog/book/<id>/, etc.
+
+Activate virtual environment : source .venv/bin/activate
